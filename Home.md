@@ -1,1 +1,1 @@
-Welcome to the curriculum wiki!
+Welcome to the Odin Project curriculum wiki!
