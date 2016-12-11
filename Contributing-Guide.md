@@ -1,4 +1,4 @@
-1. [Find an issue](https://github.com/TheOdinProject/curriculum/labels/help%20wanted) tagged with help wanted to work on. If it's a lesson issue you can choose to work on one or more sections of the lesson which are outlined in the progress list in the lesson issue or you can work on completing the entire lesson. Which ever you choose please leave a comment on the issue saying you are working on a part or the whole lesson to claim it.
+1. [Find an issue](https://github.com/TheOdinProject/curriculum/labels/help%20wanted) tagged with help wanted you want to work on. If it's a lesson issue you can choose to work on one or more sections of the lesson which are outlined in the progress list in the lesson issue or you can work on completing the entire lesson. Which ever you choose please leave a comment on the issue saying you are working on a part or the whole lesson to claim it.
 
 
 2. Download the curriculum to your local machine
