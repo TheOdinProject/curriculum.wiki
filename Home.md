@@ -14,6 +14,14 @@ Welcome to the Odin Project's Curriculum wiki!
 
 `sudo /media/$USER/VBox*/VBoxLinux*.run: No such file or directory`
 
+1.3 [[rbenv installation|rbenv-Permissions-Error]]:
+
+``` 
+ERROR:  While executing gem ... (Gem::FilePermissionError)
+You don't have write permissions for the /var/lib/gems/2.5.0 directory.
+```
+
+
 ## Guides
 
 [[Contributing to Curriculum Guide|Contributing-Guide]]
