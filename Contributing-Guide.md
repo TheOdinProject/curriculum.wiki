@@ -1,5 +1,6 @@
-1. [Find an issue](https://github.com/TheOdinProject/curriculum/labels/help%20wanted) tagged with help wanted you want to work on. If it's a lesson issue you can choose to work on one or more sections of the lesson which are outlined in the progress list in the lesson issue or you can work on completing the entire lesson. Which ever you choose please leave a comment on the issue saying you are working on a part or the whole lesson to claim it.
+1. [Find an issue](https://github.com/TheOdinProject/curriculum/labels/help%20wanted) tagged with help wanted you want to work on. Depending on the issue, you can choose to work on one or more acceptance criteria. Please comment on the issue stating what you'd like to work on and wait to be assigned before working on it. 
 
+If you would like to propose a change that is not covered in an open issue, you can create a new issue. **If the change is fairly small, such as fixing a typo or updating a link, you can submit a PR to propose the change.**
 
 2. Download the curriculum to your local machine
    * Fork and clone the curriculum to your local machine, use [this guide](https://help.github.com/articles/fork-a-repo/) if you don't know how to do that
@@ -45,5 +46,6 @@ If its a new lesson
 
   * Please Link to the issue your pull request resolves in the body of your pull request.
 
-##Need Help with Anything Here?
-Please let us know if you require any help doing any of the steps in this guide in our [contributing channel on gitter](https://gitter.im/TheOdinProject/Contributing)
+
+## Need Help with Anything Here?
+Please let us know if you require any help doing any of the steps in this guide in our [Discord's contribution-suggestions channel](https://discordapp.com/channels/505093832157691914/540903304046182425)
