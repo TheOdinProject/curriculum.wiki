@@ -41,15 +41,15 @@ If you would like to propose a change that is not covered in an open issue, plea
 
 4. If the markdown if correctly formatted, you are ready to submit a pull request:
 
-**Push your branch to your fork**
-```
-$ git push origin <your branch name here>
-```
+    **Push your branch to your fork**
+    ```
+    $ git push origin <your branch name here>
+    ```
 
-**Push your branch to your fork**
-* Go to your fork on Github after you have pushed up your branch. A new button should be visible near the top of the page. It will allow you to create a pull request to the original Odin Project Repo.
+    **Create a pull request**
+    * Go to your fork on Github after you have pushed up your branch. A new button should be visible near the top of the page. It will allow you to create a pull request to the original Odin Project Repo.
 
-* If the PR is related to an existing issue, link it in the body of your pull request, such as "resolves #1234".
+    * If the PR is related to an existing issue, link it in the body of your pull request, such as "resolves #1234".
 
 ## Need Help with Anything Here?
 Please let us know if you require any help doing any of the steps in this guide in our [Discord's contribution-suggestions channel](https://discordapp.com/channels/505093832157691914/540903304046182425).
