@@ -86,7 +86,7 @@ Your Terminal will look similar to the image below once it begins installing.
 
 [[guest-additions-vm-gas-installing.png|alt="Guest Additions installing"]]
 
-## 6. Turn on Shared Clipboard between the Host OS and your VM: (CURRENTLY BROKEN IN VBOX)
+## 6. Turn on Shared Clipboard between the Host OS and your VM:
 
 Once Guest Additions has finished installing, you can turn on Copy Pasting between your Host OS and the VM.
 
