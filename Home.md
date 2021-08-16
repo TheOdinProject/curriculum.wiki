@@ -28,6 +28,8 @@ You don't have write permissions for the /var/lib/gems/2.5.0 directory.
 
 [[Contributing to Wiki Guide|Contributing-to-Wiki]]
 
+[[Adding Images to the Curriculum Guide|Adding-Images-to-the-Curriculum]]
+
 ## Code of Conduct
 
 We abide by our [code of conduct](https://github.com/TheOdinProject/theodinproject/tree/master/doc/master/code_of_conduct.md)
