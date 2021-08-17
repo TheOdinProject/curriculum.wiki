@@ -15,7 +15,7 @@
 ### Create statically links:
 1. Go to the PR that added the image to the repo
 2. Right-click the commit ID where it was merged and select `copy link`
-
+![The commit ID is a random looking seven digit string that will appear like a message in the PR when your PR is merged.](https://cdn.statically.io/gh/wise-king-sullyman/curriculum/81577535181eae1bbaac066c37e304475af22855/images/Add-Images-Instructions/Click-Commit-ID.png)
 3. Go to https://intelligent-vin-71482.herokuapp.com/ (it may take up to 30 seconds to load if it hasn’t been used in a while)
 4. Paste the URL you copied into the text box on the main screen of that site
 5. Click `Create image links!`
