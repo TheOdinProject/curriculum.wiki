@@ -19,6 +19,6 @@ For example, on our pizza-making lesson a Knowledge Check might be: "what is the
 
 ## How many of each should there be?
 
-In most of our lessons, the number of Learning Outcomes and Knowledge Checks should be less than 5 each.
+In most of our lessons, the number of Learning Outcomes and Knowledge Checks should be between 3 and 7 each.
 
 For lessons that are particularly long or cover a large number of different topics more may be needed, but before doing the work to make a large number of Learning Outcomes or Knowledge Checks please comment on the issue you've been assigned (or post in the contribution-suggestions channel if you don't have an issue) and ask if the maintainer team agrees in your assessment.
