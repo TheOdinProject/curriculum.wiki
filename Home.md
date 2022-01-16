@@ -32,4 +32,4 @@ You don't have write permissions for the /var/lib/gems/2.5.0 directory.
 
 ## Code of Conduct
 
-We abide by our [code of conduct](https://github.com/TheOdinProject/theodinproject/tree/main/doc/main/code_of_conduct.md)
+We abide by our [code of conduct](https://github.com/TheOdinProject/theodinproject/blob/main/doc/code_of_conduct.md)
