@@ -2,7 +2,7 @@ Welcome to the Odin Project's Curriculum wiki!
 
 ## FAQ/Troubleshooting
 
-### 1. Web Development 101:
+### 1. Foundations:
 
 1.1 [[ls command not found|ls-command-not-found]]
 
