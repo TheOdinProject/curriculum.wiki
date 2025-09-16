@@ -1,1 +1,1 @@
-Contribution instructions migrated to this repo's `CONTRIBUTING.md`
+Contribution instructions migrated to [this repo's `CONTRIBUTING.md`](https://github.com/TheOdinProject/curriculum/blob/main/CONTRIBUTING.md).
